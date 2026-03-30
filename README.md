@@ -29,6 +29,10 @@ npx @michaellatman/mcp-get@latest install @llmindset/mcp-miro
 
 _Note - if you are using an old version of Windows PowerShell, you may need to run_ `Set-ExecutionPolicy Bypass -Scope Process` _before this command._
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/evalstate-mcp-miro).
+
 ## Features
 
 ![MIRO/Claude Desktop Screenshot](./2024-12-02-screenshot_1.png)
